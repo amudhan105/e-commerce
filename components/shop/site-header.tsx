@@ -19,7 +19,7 @@ export function SiteHeader({
   cartCount: number
 }) {
   return (
-    <header className="flex h-14 shrink-0 items-center justify-between gap-4 px-4 md:px-6">
+    <header className="flex h-14 shrink-0 items-center justify-between gap-2 px-4 sm:gap-4 md:px-6">
       <button
         type="button"
         onClick={() => onNavigate('home')}
@@ -43,7 +43,7 @@ export function SiteHeader({
                   onClick={() => onNavigate(step.id)}
                   aria-current={active ? 'step' : undefined}
                   className={cn(
-                    'rounded-full px-3 py-1 text-xs font-medium transition-colors md:text-sm',
+                    'rounded-full px-2.5 py-1 text-xs sm:px-3 font-medium transition-colors md:text-sm',
                     active
                       ? 'bg-foreground text-background'
                       : 'text-muted-foreground hover:text-foreground',
