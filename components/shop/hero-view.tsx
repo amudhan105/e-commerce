@@ -4,8 +4,21 @@ import { Button } from '@/components/ui/button'
 
 export function HeroView({ onShop }: { onShop: () => void }) {
   return (
-    <section className="grid min-h-0 w-full grid-cols-1 gap-4 md:grid-cols-5">
-      <div className="flex min-h-0 flex-col justify-between gap-4 rounded-3xl bg-foreground p-6 text-background md:col-span-2 md:p-8">
+    <section className="relative flex min-h-0 w-full overflow-hidden rounded-3xl bg-foreground text-background">
+      <Image
+        src="/images/hero-squad.png"
+        alt="Captain Volt and two Storm Squad action figures posing together"
+        fill
+        priority
+        sizes="100vw"
+        className="object-cover object-right"
+      />
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 bg-gradient-to-t from-foreground via-foreground/80 to-foreground/30 md:bg-gradient-to-r md:from-foreground md:via-foreground/85 md:to-foreground/10"
+      />
+
+      <div className="relative flex min-h-0 w-full flex-col justify-between gap-4 p-6 md:max-w-md md:p-8">
         <span className="inline-flex w-fit items-center gap-1.5 rounded-full bg-accent px-3 py-1 text-xs font-semibold text-accent-foreground">
           <Sparkles className="size-3.5" aria-hidden="true" />
           Storm Squad drop is live
@@ -15,7 +28,7 @@ export function HeroView({ onShop }: { onShop: () => void }) {
           <h1 className="font-display text-4xl font-bold leading-none tracking-tight text-balance lg:text-5xl">
             Welcome to <span className="text-accent">My Store</span>
           </h1>
-          <p className="max-w-sm text-sm leading-relaxed text-background/70 text-pretty">
+          <p className="max-w-sm text-sm leading-relaxed text-background/80 text-pretty">
             Collector-grade, fully articulated action figures. Engineered like
             gadgets, built for epic poses.
           </p>
@@ -30,7 +43,7 @@ export function HeroView({ onShop }: { onShop: () => void }) {
             Meet Captain Volt
             <ArrowRight className="size-4" aria-hidden="true" />
           </Button>
-          <ul className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-background/70">
+          <ul className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-background/80">
             <li className="flex items-center gap-1.5">
               <Truck className="size-3.5" aria-hidden="true" />
               Free 2-day shipping
@@ -40,22 +53,6 @@ export function HeroView({ onShop }: { onShop: () => void }) {
               Lifetime joint warranty
             </li>
           </ul>
-        </div>
-      </div>
-
-      <div className="relative hidden min-h-0 overflow-hidden rounded-3xl bg-hero md:col-span-3 md:block">
-        <Image
-          src="/images/hero-squad.png"
-          alt="Captain Volt and two Storm Squad action figures posing together"
-          fill
-          priority
-          sizes="(min-width: 768px) 60vw, 100vw"
-          className="object-cover"
-        />
-        <div className="absolute bottom-4 left-4 flex items-center gap-3 rounded-2xl bg-card/90 px-4 py-2.5 backdrop-blur">
-          <span className="font-display text-sm font-bold">Storm Squad</span>
-          <span className="h-4 w-px bg-border" aria-hidden="true" />
-          <span className="text-xs text-muted-foreground">From $34</span>
         </div>
       </div>
     </section>

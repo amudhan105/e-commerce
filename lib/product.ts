@@ -21,6 +21,24 @@ export const product = {
   ] satisfies Edition[],
 }
 
+export const testimonials = [
+  {
+    name: 'Maya R.',
+    rating: 5,
+    quote: 'The cape is real fabric and the joints hold every pose. My son has not put him down.',
+  },
+  {
+    name: 'Jordan T.',
+    rating: 5,
+    quote: 'Collector quality at a toy price. The glow edition looks unreal on my shelf.',
+  },
+  {
+    name: 'Priya K.',
+    rating: 4,
+    quote: 'Arrived in two days, packaging was gorgeous. Already eyeing the rest of the squad.',
+  },
+]
+
 export const SHIPPING = 0
 export const TAX_RATE = 0.08
 

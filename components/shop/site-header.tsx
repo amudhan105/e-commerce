@@ -28,7 +28,8 @@ export function SiteHeader({
         <span className="flex size-7 items-center justify-center rounded-lg bg-primary text-primary-foreground">
           <Zap className="size-4 fill-accent text-accent" aria-hidden="true" />
         </span>
-        HeroForge
+        <span className="hidden sm:inline">HeroForge</span>
+        <span className="sr-only sm:hidden">HeroForge home</span>
       </button>
 
       <nav aria-label="Shop steps">
