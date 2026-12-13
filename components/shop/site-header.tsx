@@ -57,7 +57,7 @@ export function SiteHeader({
         </ol>
       </nav>
 
-      <div className="relative flex size-9 items-center justify-center rounded-full border bg-card">
+      <div className="relative flex size-9 items-center justify-center rounded-full border bg-card text-card-foreground">
         <ShoppingBag className="size-4" aria-hidden="true" />
         <span className="sr-only">{`Cart, ${cartCount} items`}</span>
         {cartCount > 0 && (

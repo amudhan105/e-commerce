@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button'
 
 export function HeroView({ onShop }: { onShop: () => void }) {
   return (
-    <section className="relative flex min-h-0 w-full overflow-hidden rounded-3xl bg-hero-dark text-hero-dark-foreground">
+    <section className="relative flex min-h-0 w-full overflow-hidden rounded-3xl bg-hero-dark text-hero-dark-foreground ring-1 ring-hero-dark-foreground/10">
       <Image
         src="/images/hero-squad.png"
         alt="Captain Volt and two Storm Squad action figures posing together"
