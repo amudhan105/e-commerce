@@ -13,7 +13,7 @@ export function HeroView({ onShop }: { onShop: () => void }) {
 
         <div className="flex flex-col gap-3">
           <h1 className="font-display text-4xl font-bold leading-none tracking-tight text-balance lg:text-5xl">
-            Assemble your <span className="text-accent">shelf of heroes.</span>
+            Welcome to <span className="text-accent">My Store</span>
           </h1>
           <p className="max-w-sm text-sm leading-relaxed text-background/70 text-pretty">
             Collector-grade, fully articulated action figures. Engineered like
