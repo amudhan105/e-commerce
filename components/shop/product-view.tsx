@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
 import { formatPrice, product } from '@/lib/product'
 import type { Order } from './shop-app'
+import { Testimonials } from './testimonials'
 
 export function ProductView({
   order,
@@ -22,7 +23,8 @@ export function ProductView({
     onChange({ ...order, quantity: Math.min(5, Math.max(1, quantity)) })
 
   return (
-    <section className="grid min-h-0 w-full grid-cols-1 gap-4 md:grid-cols-2">
+    <div className="flex min-h-0 w-full flex-col gap-3">
+    <section className="grid min-h-0 flex-1 grid-cols-1 gap-4 md:grid-cols-2">
       <div className="relative hidden min-h-0 overflow-hidden rounded-3xl bg-hero md:block">
         <Image
           src={product.image}
@@ -55,7 +57,7 @@ export function ProductView({
             <span className="font-medium text-foreground">{product.rating}</span>
             {`· ${product.reviews.toLocaleString()} reviews`}
           </p>
-          <p className="text-sm leading-relaxed text-muted-foreground text-pretty">
+          <p className="line-clamp-2 text-sm leading-relaxed text-muted-foreground text-pretty">
             {product.description}
           </p>
           <ul className="flex flex-wrap gap-x-3 gap-y-1 text-xs">
@@ -131,10 +133,15 @@ export function ProductView({
             className="h-11 flex-1 gap-2 rounded-full bg-primary text-primary-foreground hover:bg-primary/90"
           >
             <Zap className="size-4 fill-accent text-accent" aria-hidden="true" />
-            {`Buy Now · ${formatPrice(edition.price * order.quantity)}`}
+            Buy Now
+            <span className="hidden sm:inline">
+              {`· ${formatPrice(edition.price * order.quantity)}`}
+            </span>
           </Button>
         </div>
       </div>
     </section>
+    <Testimonials />
+    </div>
   )
 }
