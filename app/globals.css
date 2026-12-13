@@ -9,6 +9,9 @@
   --font-display: var(--font-space-grotesk), 'Space Grotesk', system-ui, sans-serif;
   --color-hero: var(--hero);
   --color-hero-foreground: var(--hero-foreground);
+  --color-hero-dark: var(--hero-dark);
+  --color-hero-dark-foreground: var(--hero-dark-foreground);
+  --color-hero-glow: var(--hero-glow);
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
@@ -53,6 +56,9 @@
   --accent-foreground: #0d1b3d;
   --hero: #d3dde6;
   --hero-foreground: #0d1b3d;
+  --hero-dark: #2b0a0c;
+  --hero-dark-foreground: #ffffff;
+  --hero-glow: #c2261c;
   --destructive: #d92d20;
   --border: #d6dde8;
   --input: #c9d2e0;

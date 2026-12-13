@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import { product } from '@/lib/product'
+import { cn } from '@/lib/utils'
 import { SiteHeader, type View } from './site-header'
 import { HeroView } from './hero-view'
 import { ProductView } from './product-view'
@@ -20,7 +21,13 @@ export function ShopApp() {
   })
 
   return (
-    <div className="flex h-dvh flex-col overflow-hidden">
+    <div
+      className={cn(
+        'flex h-dvh flex-col overflow-hidden transition-colors duration-500',
+        view === 'home' &&
+          '[background-color:var(--hero-dark)] bg-gradient-to-b from-hero-dark via-hero-dark to-hero-glow/50 text-hero-dark-foreground',
+      )}
+    >
       <SiteHeader
         view={view}
         onNavigate={setView}
